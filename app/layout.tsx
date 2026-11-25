@@ -8,7 +8,7 @@ import "./globals.css";
 
 export async function generateMetadata(): Promise<Metadata> {
   const store = await storeSettings();
-  return { title: { default: store.name, template: `%s · ${store.name}` } };
+  return { title: { default: store.name, template: `%s | ${store.name}` } };
 }
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
